@@ -5,8 +5,8 @@
     <h2 class="mb-3">Data Jurusan</h2>
     <a href="{{ route('jurusan.create') }}" class="btn btn-primary mb-3">+ Tambah Jurusan</a>
 
-    <table class="table table-bordered">
-        <thead class="table-light">
+    <table class="table table-borderless table-hover table-sm">
+        <thead class="text-uppercase border-bottom border-dark opacity-75">
             <tr>
                 <th>No</th>
                 <th>Kode Jurusan</th>

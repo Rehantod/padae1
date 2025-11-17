@@ -11,9 +11,9 @@
         <div class="alert alert-success">{{ session('success') }}</div>
     @endif
 
-    <div class="table-responsive">
-        <table class="table table-bordered">
-            <thead class="table-primary">
+<div class="table-responsive">
+    <table class="table table-borderless table-hover table-sm">
+        <thead class="text-uppercase border-bottom border-dark opacity-75">
                 <tr>
                     <th>No</th>
                     <th>Nama Kelas</th>
